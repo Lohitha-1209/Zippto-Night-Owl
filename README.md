@@ -60,6 +60,14 @@ Only 8 weeks of night data, both groups share stores and riders, signup date dif
 - Day ordering of night users: no clear extra day orders.
 - Four-week night demand forecast, tested on a 2-week holdout.
 
+## Future work
+An AI assistant for recommendations is planned but not yet built. A store owner would ask a question such as "Should I deliver at 1 AM in Mumbai?" and get an answer based on the order data, covering:
+- whether the delivery is likely to make a profit or a loss
+- the reason, using orders, costs and delivery fee
+- what to change, such as the fee or the number of night orders needed
+ 
+The figures would be calculated from the data, with the assistant explaining them.
+
 ## AI use
 An AI assistant wrote the cleaning, analysis and report code and drafted the text. The Tableau dashboard was built by the author. The checks and an example of where the AI was wrong are in section 6 of the report.
 
