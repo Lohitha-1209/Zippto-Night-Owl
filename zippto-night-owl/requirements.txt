@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+matplotlib
+duckdb
+reportlab
+nbformat
+nbclient
+ipykernel
